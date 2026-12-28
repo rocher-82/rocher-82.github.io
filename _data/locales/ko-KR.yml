@@ -1,0 +1,7 @@
+# 메뉴 이름만 영어로 표시합니다. 나머지 문구는 테마의 한국어를 그대로 씁니다.
+tabs:
+  home: Home
+  categories: Categories
+  tags: Tags
+  archives: Archives
+  about: About
