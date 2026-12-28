@@ -1,0 +1,8 @@
+{
+  // 캡처한 그림을 글에 Ctrl+V 하면 assets/img/posts/<글 파일 이름>/ 에 저장됩니다
+  "markdown.copyFiles.destination": {
+    "**/_posts/**/*.md": "/assets/img/posts/${documentBaseName}/",
+    "**/_drafts/**/*.md": "/assets/img/posts/${documentBaseName}/"
+  },
+  "markdown.editor.filePaste.enabled": "smart"
+}
