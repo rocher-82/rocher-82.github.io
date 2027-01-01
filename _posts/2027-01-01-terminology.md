@@ -46,6 +46,7 @@ pin: true
 - transfer: (training 할 때) 새 task로 옮긴다는 의미
 - Big Transfer(BiT): 대규모 pre-training 뒤에 fine-tuning하는 방법을 제시  
 [논문] Google Research, ECCV 2020 [arXiv](https://arxiv.org/abs/1912.11370)
+- "Transfer to ImageNet"은 pre-training한 모델을 ImageNet에 옮겨 성능을 평가했다는 뜻이다. 보통 ImageNet의 학습용 데이터로 fine-tuning한 뒤, 평가용 데이터로 정확도를 측정한다. ImageNet을 비롯한 많은 dataset은 처음부터 학습용과 평가용으로 나뉘어 배포된다.
 
 
 ### Self-supervision
