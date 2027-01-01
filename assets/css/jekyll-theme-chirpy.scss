@@ -64,3 +64,12 @@
     max-height: 11rem;
   }
 }
+
+/* 안내 상자(.prompt-info 등)의 왼쪽 아이콘을 없앤다 */
+blockquote[class^='prompt-'] {
+  padding-left: 1rem;
+
+  &::before {
+    display: none;
+  }
+}
