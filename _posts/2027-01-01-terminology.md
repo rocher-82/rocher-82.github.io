@@ -87,6 +87,11 @@ $$ GELU(x) = x \cdot \Phi (x) $$
   - translation equivariance: 물체가 옆으로 가면 특징도 똑같이 옮겨감
   - locality: 가까운 pixel끼리 관련이 더 깊다. 
 
+### LN
+
+- **L**ayer **N**ormalization, 각 layer마다 벡터들을 정규화하여 평균 0, 표준편차 1로 맞추는 작업
+- 처음 transformer에서는 MSA와 MLP를 지난 뒤에 LN을 수행하였다. 그러나 LN을 먼저 수행하는 pre-norm이 더 안정적이라고 알려지면서 ViT에서는 pre-norm 방식으로 사용한다.
+
 
 ## 분석
 
