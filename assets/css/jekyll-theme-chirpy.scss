@@ -19,3 +19,48 @@
   padding-bottom: 0.4rem;
   border-bottom: 1px solid rgb(128 128 128 / 40%);
 }
+
+/* 용어집 링크 미리보기 (assets/js/term-preview.js) */
+#term-preview {
+  position: fixed;
+  z-index: 1050;
+  width: min(26rem, calc(100vw - 1rem));
+  padding: 0.75rem 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-color);
+  background: var(--card-bg);
+  border: 1px solid rgb(128 128 128 / 40%);
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 1rem rgb(0 0 0 / 25%);
+
+  &[hidden] {
+    display: none;
+  }
+
+  .term-preview-title {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 1rem;
+    color: var(--heading-color);
+  }
+
+  ul,
+  ol {
+    padding-left: 1.25rem;
+    margin-bottom: 0.25rem;
+  }
+
+  p {
+    margin-bottom: 0.25rem;
+  }
+
+  img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 11rem;
+  }
+}
