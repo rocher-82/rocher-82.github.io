@@ -1,0 +1,21 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+/* 글의 ## 제목 아래에 선을 긋는다 */
+.content > h2 {
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgb(128 128 128 / 40%);
+}
