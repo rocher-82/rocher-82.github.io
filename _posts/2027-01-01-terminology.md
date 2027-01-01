@@ -3,7 +3,6 @@ title: "논문 용어 정리"
 categories: [논문 리뷰, Terminology]
 tags: [terminology]
 math: true
-pin: true
 ---
 
 논문을 읽으면서 새로 알게 된 용어를 정리합니다. 새 논문을 읽을 때마다 추가합니다.
