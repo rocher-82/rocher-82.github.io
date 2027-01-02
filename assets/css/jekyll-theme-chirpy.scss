@@ -73,3 +73,8 @@ blockquote[class^='prompt-'] {
     display: none;
   }
 }
+
+/* 미리보기 글이 한 줄뿐이어도 목록 카드의 크기를 두 줄로 유지한다 */
+#post-list .card-text.content p {
+  min-height: 3em;
+}
